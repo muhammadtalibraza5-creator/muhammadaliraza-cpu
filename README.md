@@ -1,24 +1,28 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  MUHAMMAD ALI RAZA — PROFESSIONAL 3D DASHBOARD README          -->
-<!--  Theme: Deep Navy #0A1628 + Cyan #00B4D8                       -->
+<!--  Fixed: Table Rendering, Fonts, Backgrounds & Colors           -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
+<!-- 3D Animated Header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1628,40:0D2137,100:00B4D8&height=200&section=header&text=Muhammad%20Ali%20Raza&fontSize=52&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Industrial%20Engineer%20%7C%20Agent-Based%20Modeling%20%7C%20Smart%20Manufacturing%20%7C%20ML&descAlignY=60&descSize=15&descColor=90E0EF" width="100%" alt="Header"/>
 
+<!-- Typing Animation -->
 <a href="https://github.com/muhammadaliraza-cpu">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2800&pause=900&color=00B4D8&center=true&vCenter=true&width=800&lines=Industrial+Engineer+%7C+PEC-Registered;Agent-Based+Modeling+in+NetLogo;Machine+Learning+%2B+Causal+Inference;Smart+Manufacturing+%26+Digital+Twins;Open+to+Research+%26+PhD+Opportunities" alt="Typing Animation"/>
 </a>
 
 <br/><br/>
 
+<!-- Status Badges -->
 <img src="https://img.shields.io/badge/OPEN_TO_WORK-Research_%7C_Master's_%7C_PhD-00B4D8?style=for-the-badge&labelColor=0A1628&logo=checkmarx&logoColor=white" alt="Open to Work"/>
 <img src="https://img.shields.io/badge/Pakistan-0A1628?style=for-the-badge&logo=googlemaps&logoColor=00B4D8" alt="Location"/>
 <img src="https://img.shields.io/badge/Relocation_%26_Remote-0A1628?style=for-the-badge&logo=earth&logoColor=00B4D8" alt="Relocation"/>
 
 <br/><br/>
 
+<!-- Social Links -->
 <a href="https://www.linkedin.com/in/muhammad-ali-raza-b24351309/">
   <img src="https://img.shields.io/badge/LinkedIn-0A1628?style=for-the-badge&logo=linkedin&logoColor=00B4D8" alt="LinkedIn"/>
 </a>
@@ -43,29 +47,29 @@
 > **Industrial Engineering graduate** (UET Taxila, Pakistan) and **PEC-registered engineer**.  
 > I use **machine learning, causal inference, and simulation** to help manufacturers improve quality and reduce waste.
 
-<table>
+<table align="center" width="100%" style="border: none;">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#0D2137" style="padding: 15px; border-radius: 8px; border: 1px solid #00B4D8;">
 
-**🔭 Currently Building**  
-Agent-based simulations of manufacturing systems in **NetLogo**
+<b>🔭 Currently Building</b><br/>
+Agent-based simulations in <b>NetLogo</b><br/><br/>
 
-**📄 Manuscript Under Review**  
-*Smart Quality Control in Jeans Manufacturing* — **Springer Nature**
+<b>📄 Manuscript Under Review</b><br/>
+<i>Smart Quality Control in Jeans Manufacturing</i> — <b>Springer Nature</b><br/><br/>
 
-**👯 Open to Collaborate On**  
+<b>👯 Open to Collaborate On</b><br/>
 ABM · Digital Twins · ML for Smart Manufacturing
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#0D2137" style="padding: 15px; border-radius: 8px; border: 1px solid #00B4D8;">
 
-**🌱 Currently Learning**  
-Digital Twins · Deep Learning · Advanced ABM
+<b>🌱 Currently Learning</b><br/>
+Digital Twins · Deep Learning · Advanced ABM<br/><br/>
 
-**💬 Ask Me About**  
-NetLogo · Quality Control Analytics · openLCA
+<b>💬 Ask Me About</b><br/>
+NetLogo · Quality Control Analytics · openLCA<br/><br/>
 
-**⚡ Fun Fact**  
+<b>⚡ Fun Fact</b><br/>
 I taught myself NetLogo in 2–3 months during my final year project
 
 </td>
@@ -76,29 +80,23 @@ I taught myself NetLogo in 2–3 months during my final year project
 
 ## 🎯 What I Bring to the Table
 
-<table>
+<table align="center" width="100%" style="border: none;">
 <tr>
-<td align="center" width="33%" valign="top">
+<td align="center" width="33%" valign="top" bgcolor="#0D2137" style="padding: 20px; border-radius: 8px; border: 1px solid #00B4D8;">
 
-### 🧠
-**ML + Causal Inference**
-
+<h3 style="color: #00B4D8; margin-top: 0;">🧠 ML + Causal Inference</h3>
 <sub>Defect classification · Rework prediction · Counterfactual "what-if" analysis for SMEs</sub>
 
 </td>
-<td align="center" width="33%" valign="top">
+<td align="center" width="33%" valign="top" bgcolor="#0D2137" style="padding: 20px; border-radius: 8px; border: 1px solid #00B4D8;">
 
-### 🏭
-**Simulation & Modeling**
-
+<h3 style="color: #00B4D8; margin-top: 0;">🏭 Simulation & Modeling</h3>
 <sub>Agent-based (NetLogo) · Discrete-event (Arena/FlexSim) · System dynamics</sub>
 
 </td>
-<td align="center" width="33%" valign="top">
+<td align="center" width="33%" valign="top" bgcolor="#0D2137" style="padding: 20px; border-radius: 8px; border: 1px solid #00B4D8;">
 
-### 🌱
-**Sustainable Manufacturing**
-
+<h3 style="color: #00B4D8; margin-top: 0;">🌱 Sustainable Manufacturing</h3>
 <sub>Life cycle assessment · openLCA · ecoinvent 3.10 · EF 3.1 method</sub>
 
 </td>
@@ -111,28 +109,34 @@ I taught myself NetLogo in 2–3 months during my final year project
 
 <div align="center">
 
-**Programming & Analytics**
+<b style="color: #00B4D8; font-size: 18px;">Programming & Analytics</b><br/><br/>
 
 <img src="https://img.shields.io/badge/Python-0A1628?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
 <img src="https://img.shields.io/badge/R-0A1628?style=for-the-badge&logo=r&logoColor=276DC3" alt="R"/>
 <img src="https://img.shields.io/badge/Minitab-0A1628?style=for-the-badge&logoColor=F57C00" alt="Minitab"/>
 <img src="https://img.shields.io/badge/Maple-0A1628?style=for-the-badge&logoColor=CC0000" alt="Maple"/>
 
-**Simulation & Modeling**
+<br/><br/>
+
+<b style="color: #00B4D8; font-size: 18px;">Simulation & Modeling</b><br/><br/>
 
 <img src="https://img.shields.io/badge/NetLogo-0A1628?style=for-the-badge&logoColor=FF6600" alt="NetLogo"/>
 <img src="https://img.shields.io/badge/Arena-0A1628?style=for-the-badge&logoColor=1976D2" alt="Arena"/>
 <img src="https://img.shields.io/badge/FlexSim-0A1628?style=for-the-badge&logoColor=00897B" alt="FlexSim"/>
 <img src="https://img.shields.io/badge/OpenSim-0A1628?style=for-the-badge&logoColor=455A64" alt="OpenSim"/>
 
-**Design & Engineering**
+<br/><br/>
+
+<b style="color: #00B4D8; font-size: 18px;">Design & Engineering</b><br/><br/>
 
 <img src="https://img.shields.io/badge/SolidWorks-0A1628?style=for-the-badge&logo=dassaultsystemes&logoColor=D32F2F" alt="SolidWorks"/>
 <img src="https://img.shields.io/badge/AutoCAD-0A1628?style=for-the-badge&logo=autodesk&logoColor=E51050" alt="AutoCAD"/>
 <img src="https://img.shields.io/badge/ANSYS-0A1628?style=for-the-badge&logoColor=FFB71B" alt="ANSYS"/>
 <img src="https://img.shields.io/badge/Factory_CAD-0A1628?style=for-the-badge&logoColor=546E7A" alt="Factory CAD"/>
 
-**Sustainability & Management**
+<br/><br/>
+
+<b style="color: #00B4D8; font-size: 18px;">Sustainability & Management</b><br/><br/>
 
 <img src="https://img.shields.io/badge/openLCA-0A1628?style=for-the-badge&logoColor=2E7D32" alt="openLCA"/>
 <img src="https://img.shields.io/badge/Primavera_P6-0A1628?style=for-the-badge&logoColor=C74634" alt="Primavera P6"/>
@@ -145,12 +149,16 @@ I taught myself NetLogo in 2–3 months during my final year project
 
 ## 🎓 Education
 
-**BSc Industrial Engineering**  
-🏛️ University of Engineering and Technology (UET), Taxila, Pakistan  
-📅 Oct 2021 – Jul 2025 &nbsp;|&nbsp; 🎯 CGPA **3.26 / 4.00**
+<table align="center" width="100%" style="border: none;">
+<tr>
+<td bgcolor="#0D2137" style="padding: 20px; border-radius: 8px; border: 1px solid #00B4D8;">
 
-**Final Year Project:** *Big Data Analytics for Quality Control in Manufacturing SMEs*  
-<sub>Supervisor: Dr. Abid Ali</sub>
+<h3 style="color: #00B4D8; margin-top: 0;">BSc Industrial Engineering</h3>
+<b>University of Engineering and Technology (UET), Taxila, Pakistan</b><br/>
+📅 Oct 2021 – Jul 2025 &nbsp;|&nbsp; 🎯 CGPA <b>3.26 / 4.00</b><br/><br/>
+
+<b>Final Year Project:</b> <i>Big Data Analytics for Quality Control in Manufacturing SMEs</i><br/>
+<sub>Supervisor: Dr. Abid Ali</sub><br/><br/>
 
 | ✅ | Achievement |
 |:---:|:---|
@@ -161,38 +169,34 @@ I taught myself NetLogo in 2–3 months during my final year project
 | 5 | Counterfactual "what-if" analyses on defect severity reduction |
 | 6 | Framed around **SDGs 8, 9, 12, 13** as an SME decision-support tool |
 
+</td>
+</tr>
+</table>
+
 ---
 
 ## 📚 Publications & Service
 
-<table>
+<table align="center" width="100%" style="border: none;">
 <tr>
-<td width="33%" align="center" valign="top">
+<td width="33%" align="center" valign="top" bgcolor="#0D2137" style="padding: 15px; border-radius: 8px; border: 1px solid #00B4D8;">
 
-### 📄
-**Under Review**
-
-<sub>*Smart Quality Control in Jeans Manufacturing: A Data-Driven Framework Using MLP, ARM, and Causal Analysis*</sub>
-
-<sub>Int. J. of Systems Assurance Engineering and Management — **Springer Nature**</sub>
+<h3 style="color: #00B4D8; margin-top: 0;">📄 Under Review</h3>
+<sub><i>Smart Quality Control in Jeans Manufacturing: A Data-Driven Framework Using MLP, ARM, and Causal Analysis</i></sub><br/><br/>
+<sub>Int. J. of Systems Assurance Engineering and Management — <b>Springer Nature</b></sub>
 
 </td>
-<td width="33%" align="center" valign="top">
+<td width="33%" align="center" valign="top" bgcolor="#0D2137" style="padding: 15px; border-radius: 8px; border: 1px solid #00B4D8;">
 
-### ✅
-**Accepted**
-
-<sub>Z. Batool, **M. A. Raza**, A. Hamza, M. T. Raza — *Mass-Based Comparative LCA of PET Bottles, Aluminium Cans, and Tetra Pak Cartons*</sub>
-
+<h3 style="color: #00B4D8; margin-top: 0;">✅ Accepted</h3>
+<sub>Z. Batool, <b>M. A. Raza</b>, A. Hamza, M. T. Raza — <i>Mass-Based Comparative LCA of PET Bottles, Aluminium Cans, and Tetra Pak Cartons</i></sub><br/><br/>
 <sub>I3CES-26, 2026</sub>
 
 </td>
-<td width="33%" align="center" valign="top">
+<td width="33%" align="center" valign="top" bgcolor="#0D2137" style="padding: 15px; border-radius: 8px; border: 1px solid #00B4D8;">
 
-### 🧑‍⚖️
-**Peer Reviewer**
-
-<sub>International Journal of Systems Assurance Engineering and Management — **Springer Nature**</sub>
+<h3 style="color: #00B4D8; margin-top: 0;">🧑‍⚖️ Peer Reviewer</h3>
+<sub>International Journal of Systems Assurance Engineering and Management — <b>Springer Nature</b></sub>
 
 </td>
 </tr>
@@ -202,43 +206,37 @@ I taught myself NetLogo in 2–3 months during my final year project
 
 ## 🔬 Featured Projects
 
-<table>
+<table align="center" width="100%" style="border: none;">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#0D2137" style="padding: 20px; border-radius: 8px; border: 1px solid #00B4D8;">
 
-### 🚨 Mass Attack Scenario
-
-Agent-based **NetLogo** simulation of campus emergency response — published on **NetLogo Modeling Commons**.
-
+<h3 style="color: #00B4D8; margin-top: 0;">🚨 Mass Attack Scenario</h3>
+Agent-based <b>NetLogo</b> simulation of campus emergency response — published on <b>NetLogo Modeling Commons</b>.<br/><br/>
 <a href="https://www.modelingcommons.org/models/mass-attack-scenario/VHsSeWdJsrLg0lRnW9jk5">
   <img src="https://img.shields.io/badge/VIEW_MODEL-00B4D8?style=for-the-badge&logo=internetexplorer&logoColor=0A1628" alt="View Model"/>
 </a>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#0D2137" style="padding: 20px; border-radius: 8px; border: 1px solid #00B4D8;">
 
-### 🧬 Agent-Based Modeling in NetLogo
-
-*2025 – present*
-
-- Replicated **Creative City** model (George Mason University) — income, population growth & brain drain
-- Built a **disease-spread model** with hospital zones
-- Modeled **fungal mycelium growth**
+<h3 style="color: #00B4D8; margin-top: 0;">🧬 Agent-Based Modeling in NetLogo</h3>
+<i>2025 – present</i><br/><br/>
+• Replicated <b>Creative City</b> model (George Mason University) — income, population growth & brain drain<br/>
+• Built a <b>disease-spread model</b> with hospital zones<br/>
+• Modeled <b>fungal mycelium growth</b>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#0D2137" style="padding: 20px; border-radius: 8px; border: 1px solid #00B4D8;">
 
-### ♻️ Life Cycle Assessment of Beverage Packaging
-
-PET, aluminium & carton packaging modeled per kg in **openLCA** with **ecoinvent 3.10** and the **EF 3.1** method.
+<h3 style="color: #00B4D8; margin-top: 0;">♻️ Life Cycle Assessment of Beverage Packaging</h3>
+PET, aluminium & carton packaging modeled per kg in <b>openLCA</b> with <b>ecoinvent 3.10</b> and the <b>EF 3.1</b> method.
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#0D2137" style="padding: 20px; border-radius: 8px; border: 1px solid #00B4D8;">
 
-### 🏭 More Academic Projects
-
+<h3 style="color: #00B4D8; margin-top: 0;">🏭 More Academic Projects</h3>
 <sub>
 • Job Shop Sequencing (GA + SA in Python) — reduced total processing time<br/>
 • Bakery Simulation (Arena) — +15% simulated throughput<br/>
@@ -259,54 +257,58 @@ PET, aluminium & carton packaging modeled per kg in **openLCA** with **ecoinvent
 
 ## 💼 Experience
 
-### 🏢 Warehouse Management (Inventory Control)
-📍 Dera Adda, Multan &nbsp;|&nbsp; 📅 Oct 2025 – Sep 2026  
-<sub>Managed daily inventory control and coordinated supplier deliveries.</sub>
+<table align="center" width="100%" style="border: none;">
+<tr>
+<td bgcolor="#0D2137" style="padding: 20px; border-radius: 8px; border: 1px solid #00B4D8;">
 
-### 💻 Freelance Engineer
-📍 Fiverr & Upwork &nbsp;|&nbsp; 📅 Mar 2022 – Present  
-<sub>AutoCAD Mechanical drafting and CRM automation (GoHighLevel) for international clients — full remote client cycle.</sub>
+<h3 style="color: #00B4D8; margin-top: 0;">🏢 Warehouse Management (Inventory Control)</h3>
+📍 Dera Adda, Multan &nbsp;|&nbsp; 📅 Oct 2025 – Sep 2026<br/>
+<sub>Managed daily inventory control and coordinated supplier deliveries.</sub><br/><br/>
 
-### 🥤 Production Intern
-📍 Pepsi, Shamim & Co. (Pvt) Ltd, Multan &nbsp;|&nbsp; 📅 Jul – Aug 2024  
-<sub>Operated bottling-line machinery, supported quality control and line balancing.</sub>
+<h3 style="color: #00B4D8; margin-top: 15px;">💻 Freelance Engineer</h3>
+📍 Fiverr & Upwork &nbsp;|&nbsp; 📅 Mar 2022 – Present<br/>
+<sub>AutoCAD Mechanical drafting and CRM automation (GoHighLevel) for international clients — full remote client cycle.</sub><br/><br/>
 
-### ⚙️ Intern Industrial Engineer
-📍 Heavy Mechanical Complex, Taxila &nbsp;|&nbsp; 📅 Aug – Nov 2023  
+<h3 style="color: #00B4D8; margin-top: 15px;">🥤 Production Intern</h3>
+📍 Pepsi, Shamim & Co. (Pvt) Ltd, Multan &nbsp;|&nbsp; 📅 Jul – Aug 2024<br/>
+<sub>Operated bottling-line machinery, supported quality control and line balancing.</sub><br/><br/>
+
+<h3 style="color: #00B4D8; margin-top: 15px;">⚙️ Intern Industrial Engineer</h3>
+📍 Heavy Mechanical Complex, Taxila &nbsp;|&nbsp; 📅 Aug – Nov 2023<br/>
 <sub>Lean improvements, hazard identification, troubleshooting, KPI monitoring.</sub>
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🏆 Honours & Awards
 
-<table>
+<table align="center" width="100%" style="border: none;">
 <tr>
-<td align="center" width="25%" valign="top">
+<td align="center" width="25%" valign="top" bgcolor="#0D2137" style="padding: 15px; border-radius: 8px; border: 1px solid #00B4D8;">
 
-### 🥇
-**Winner**  
-Open Doors: Russian Scholarship Project
-
-</td>
-<td align="center" width="25%" valign="top">
-
-### 🌟
-**Selected**  
-From **12,000+ applicants** — PepsiCo Roshan Kal
+<h3 style="color: #00B4D8; margin-top: 0;">🥇 Winner</h3>
+<sub>Open Doors: Russian Scholarship Project</sub>
 
 </td>
-<td align="center" width="25%" valign="top">
+<td align="center" width="25%" valign="top" bgcolor="#0D2137" style="padding: 15px; border-radius: 8px; border: 1px solid #00B4D8;">
 
-### 🏅
-**Best Performance Award 2024**  
-ASME UET Taxila
+<h3 style="color: #00B4D8; margin-top: 0;">🌟 Selected</h3>
+<sub>From 12,000+ applicants — PepsiCo Roshan Kal</sub>
 
 </td>
-<td align="center" width="25%" valign="top">
+<td align="center" width="25%" valign="top" bgcolor="#0D2137" style="padding: 15px; border-radius: 8px; border: 1px solid #00B4D8;">
 
-### 🛠️
-**Registered Engineer**  
-PEC, Nov 2025
+<h3 style="color: #00B4D8; margin-top: 0;">🏅 Best Perf. 2024</h3>
+<sub>ASME UET Taxila</sub>
+
+</td>
+<td align="center" width="25%" valign="top" bgcolor="#0D2137" style="padding: 15px; border-radius: 8px; border: 1px solid #00B4D8;">
+
+<h3 style="color: #00B4D8; margin-top: 0;">🛠️ Registered</h3>
+<sub>PEC, Nov 2025</sub>
 
 </td>
 </tr>
@@ -346,10 +348,18 @@ PEC, Nov 2025
 
 ## 🗣️ Languages
 
+<table align="center" width="100%" style="border: none;">
+<tr>
+<td bgcolor="#0D2137" style="padding: 15px; border-radius: 8px; border: 1px solid #00B4D8;">
+
 | Language | Level |
 |:---|:---|
 | **English** | IELTS Academic 6.0 (Dec 2025) · EF SET C1 Advanced (Feb 2026) |
 | **Urdu** | Native |
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -357,7 +367,7 @@ PEC, Nov 2025
 
 <div align="center">
 
-<!-- Yeh cards GitHub Actions se generate honge (Step 2 dekhein) -->
+<!-- In cards ko dekhne ke liye Step 2 (GitHub Actions) lazmi karein -->
 <img src="./profile/stats.svg" height="180" alt="GitHub Stats"/>
 <img src="./profile/streak.svg" height="180" alt="GitHub Streak"/>
 
