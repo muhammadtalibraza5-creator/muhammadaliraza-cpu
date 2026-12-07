@@ -1,28 +1,24 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!--  3D PROFESSIONAL DASHBOARD — MUHAMMAD ALI RAZA                  -->
-<!--  Theme: Deep Navy + Cyan Accent | Font: Consistent Sizing       -->
+<!--  MUHAMMAD ALI RAZA — PROFESSIONAL 3D DASHBOARD README          -->
+<!--  Theme: Deep Navy #0A1628 + Cyan #00B4D8                       -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<!-- 3D Animated Header Wave -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1628,40:0D2137,100:00B4D8&height=200&section=header&text=Muhammad%20Ali%20Raza&fontSize=52&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Industrial%20Engineer%20%7C%20Agent-Based%20Modeling%20%7C%20Smart%20Manufacturing%20%7C%20ML&descAlignY=60&descSize=15&descColor=90E0EF" width="100%" alt="Header"/>
 
-<!-- Animated Typing -->
 <a href="https://github.com/muhammadaliraza-cpu">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2800&pause=900&color=00B4D8&center=true&vCenter=true&width=800&lines=Industrial+Engineer+%7C+PEC-Registered;Agent-Based+Modeling+in+NetLogo;Machine+Learning+%2B+Causal+Inference;Smart+Manufacturing+%26+Digital+Twins;Open+to+Research+%26+PhD+Opportunities" alt="Typing Animation"/>
 </a>
 
 <br/><br/>
 
-<!-- Status Badges — Consistent Size & Colour -->
 <img src="https://img.shields.io/badge/OPEN_TO_WORK-Research_%7C_Master's_%7C_PhD-00B4D8?style=for-the-badge&labelColor=0A1628&logo=checkmarx&logoColor=white" alt="Open to Work"/>
 <img src="https://img.shields.io/badge/Pakistan-0A1628?style=for-the-badge&logo=googlemaps&logoColor=00B4D8" alt="Location"/>
 <img src="https://img.shields.io/badge/Relocation_%26_Remote-0A1628?style=for-the-badge&logo=earth&logoColor=00B4D8" alt="Relocation"/>
 
 <br/><br/>
 
-<!-- Connect Links -->
 <a href="https://www.linkedin.com/in/muhammad-ali-raza-b24351309/">
   <img src="https://img.shields.io/badge/LinkedIn-0A1628?style=for-the-badge&logo=linkedin&logoColor=00B4D8" alt="LinkedIn"/>
 </a>
@@ -38,56 +34,39 @@
 
 </div>
 
-<!-- ═══════════════════════ 3D DIVIDER ═══════════════════════ -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00B4D8,50:0D2137,100:00B4D8&height=3" width="100%" alt="Divider"/>
 
 ---
 
-<!-- ═══════════════════════ ABOUT + LIVE STATS ═══════════════════════ -->
-<table align="center" width="100%">
-<tr>
-<td width="55%" valign="top">
-
 ## 🧊 About Me
 
-> **Industrial Engineering graduate** (UET Taxila) and **PEC-registered engineer**. I use machine learning, causal inference, and simulation to help manufacturers improve quality and reduce waste.
+> **Industrial Engineering graduate** (UET Taxila, Pakistan) and **PEC-registered engineer**.  
+> I use **machine learning, causal inference, and simulation** to help manufacturers improve quality and reduce waste.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🔭 Currently**
-Agent-based simulations in NetLogo
+**🔭 Currently Building**  
+Agent-based simulations of manufacturing systems in **NetLogo**
 
-**📄 Under Review**
-Springer Nature — *Smart Quality Control*
+**📄 Manuscript Under Review**  
+*Smart Quality Control in Jeans Manufacturing* — **Springer Nature**
 
-**👯 Collaborate On**
-ABM · Digital Twins · ML for Manufacturing
+**👯 Open to Collaborate On**  
+ABM · Digital Twins · ML for Smart Manufacturing
 
 </td>
 <td width="50%" valign="top">
 
-**🌱 Learning**
+**🌱 Currently Learning**  
 Digital Twins · Deep Learning · Advanced ABM
 
-**💬 Ask Me About**
-NetLogo · Quality Analytics · openLCA
+**💬 Ask Me About**  
+NetLogo · Quality Control Analytics · openLCA
 
-**⚡ Fun Fact**
-Self-taught NetLogo in 2–3 months
-
-</td>
-</tr>
-</table>
-
-</td>
-<td width="45%" align="center" valign="top">
-
-<!-- 3D Stats Card — Live & Working -->
-<a href="https://github.com/muhammadaliraza-cpu">
-  <img src="https://github-readme-stats.vercel.app/api?username=muhammadaliraza-cpu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A1628&title_color=00B4D8&icon_color=00B4D8&text_color=C9D6DF&rank_icon=github&include_all_commits=true&count_private=true&border_radius=12" width="100%" alt="GitHub Stats"/>
-</a>
+**⚡ Fun Fact**  
+I taught myself NetLogo in 2–3 months during my final year project
 
 </td>
 </tr>
@@ -95,33 +74,32 @@ Self-taught NetLogo in 2–3 months
 
 ---
 
-<!-- ═══════════════════════ CORE COMPETENCIES ═══════════════════════ -->
-## 🎯 Core Competencies
+## 🎯 What I Bring to the Table
 
-<table align="center" width="100%">
+<table>
 <tr>
-<td align="center" width="33%" bgcolor="#0D2137">
+<td align="center" width="33%" valign="top">
 
 ### 🧠
 **ML + Causal Inference**
 
-<sub>Defect classification · Rework prediction · Counterfactual analysis for SMEs</sub>
+<sub>Defect classification · Rework prediction · Counterfactual "what-if" analysis for SMEs</sub>
 
 </td>
-<td align="center" width="33%" bgcolor="#0D2137">
+<td align="center" width="33%" valign="top">
 
 ### 🏭
 **Simulation & Modeling**
 
-<sub>Agent-Based (NetLogo) · Discrete-Event (Arena/FlexSim) · System Dynamics</sub>
+<sub>Agent-based (NetLogo) · Discrete-event (Arena/FlexSim) · System dynamics</sub>
 
 </td>
-<td align="center" width="33%" bgcolor="#0D2137">
+<td align="center" width="33%" valign="top">
 
 ### 🌱
 **Sustainable Manufacturing**
 
-<sub>Life Cycle Assessment · openLCA · ecoinvent 3.10 · EF 3.1</sub>
+<sub>Life cycle assessment · openLCA · ecoinvent 3.10 · EF 3.1 method</sub>
 
 </td>
 </tr>
@@ -129,8 +107,7 @@ Self-taught NetLogo in 2–3 months
 
 ---
 
-<!-- ═══════════════════════ TECH STACK — 3D CARDS ═══════════════════════ -->
-## 🛠️ Tech Stack
+## 🚀 Tech Stack
 
 <div align="center">
 
@@ -166,15 +143,10 @@ Self-taught NetLogo in 2–3 months
 
 ---
 
-<!-- ═══════════════════════ EDUCATION ═══════════════════════ -->
 ## 🎓 Education
 
-<table align="center" width="100%">
-<tr>
-<td bgcolor="#0D2137">
-
-### BSc Industrial Engineering
-**University of Engineering and Technology (UET), Taxila, Pakistan**  
+**BSc Industrial Engineering**  
+🏛️ University of Engineering and Technology (UET), Taxila, Pakistan  
 📅 Oct 2021 – Jul 2025 &nbsp;|&nbsp; 🎯 CGPA **3.26 / 4.00**
 
 **Final Year Project:** *Big Data Analytics for Quality Control in Manufacturing SMEs*  
@@ -187,20 +159,15 @@ Self-taught NetLogo in 2–3 months
 | 3 | Causal inference (Pearl's Causal Ladder) → separated causes from correlations |
 | 4 | MLP → classified defects and predicted rework probability |
 | 5 | Counterfactual "what-if" analyses on defect severity reduction |
-| 6 | Framed around **SDGs 8, 9, 12, 13** as SME decision-support tool |
-
-</td>
-</tr>
-</table>
+| 6 | Framed around **SDGs 8, 9, 12, 13** as an SME decision-support tool |
 
 ---
 
-<!-- ═══════════════════════ PUBLICATIONS ═══════════════════════ -->
 ## 📚 Publications & Service
 
-<table align="center" width="100%">
+<table>
 <tr>
-<td width="33%" align="center" bgcolor="#0D2137">
+<td width="33%" align="center" valign="top">
 
 ### 📄
 **Under Review**
@@ -210,7 +177,7 @@ Self-taught NetLogo in 2–3 months
 <sub>Int. J. of Systems Assurance Engineering and Management — **Springer Nature**</sub>
 
 </td>
-<td width="33%" align="center" bgcolor="#0D2137">
+<td width="33%" align="center" valign="top">
 
 ### ✅
 **Accepted**
@@ -220,7 +187,7 @@ Self-taught NetLogo in 2–3 months
 <sub>I3CES-26, 2026</sub>
 
 </td>
-<td width="33%" align="center" bgcolor="#0D2137">
+<td width="33%" align="center" valign="top">
 
 ### 🧑‍⚖️
 **Peer Reviewer**
@@ -233,14 +200,14 @@ Self-taught NetLogo in 2–3 months
 
 ---
 
-<!-- ═══════════════════════ FEATURED PROJECTS ═══════════════════════ -->
 ## 🔬 Featured Projects
 
-<table align="center" width="100%">
+<table>
 <tr>
-<td width="50%" valign="top" bgcolor="#0D2137">
+<td width="50%" valign="top">
 
 ### 🚨 Mass Attack Scenario
+
 Agent-based **NetLogo** simulation of campus emergency response — published on **NetLogo Modeling Commons**.
 
 <a href="https://www.modelingcommons.org/models/mass-attack-scenario/VHsSeWdJsrLg0lRnW9jk5">
@@ -248,9 +215,10 @@ Agent-based **NetLogo** simulation of campus emergency response — published on
 </a>
 
 </td>
-<td width="50%" valign="top" bgcolor="#0D2137">
+<td width="50%" valign="top">
 
 ### 🧬 Agent-Based Modeling in NetLogo
+
 *2025 – present*
 
 - Replicated **Creative City** model (George Mason University) — income, population growth & brain drain
@@ -260,15 +228,17 @@ Agent-based **NetLogo** simulation of campus emergency response — published on
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top" bgcolor="#0D2137">
+<td width="50%" valign="top">
 
 ### ♻️ Life Cycle Assessment of Beverage Packaging
+
 PET, aluminium & carton packaging modeled per kg in **openLCA** with **ecoinvent 3.10** and the **EF 3.1** method.
 
 </td>
-<td width="50%" valign="top" bgcolor="#0D2137">
+<td width="50%" valign="top">
 
 ### 🏭 More Academic Projects
+
 <sub>
 • Job Shop Sequencing (GA + SA in Python) — reduced total processing time<br/>
 • Bakery Simulation (Arena) — +15% simulated throughput<br/>
@@ -287,12 +257,7 @@ PET, aluminium & carton packaging modeled per kg in **openLCA** with **ecoinvent
 
 ---
 
-<!-- ═══════════════════════ EXPERIENCE ═══════════════════════ -->
 ## 💼 Experience
-
-<table align="center" width="100%">
-<tr>
-<td bgcolor="#0D2137">
 
 ### 🏢 Warehouse Management (Inventory Control)
 📍 Dera Adda, Multan &nbsp;|&nbsp; 📅 Oct 2025 – Sep 2026  
@@ -310,42 +275,37 @@ PET, aluminium & carton packaging modeled per kg in **openLCA** with **ecoinvent
 📍 Heavy Mechanical Complex, Taxila &nbsp;|&nbsp; 📅 Aug – Nov 2023  
 <sub>Lean improvements, hazard identification, troubleshooting, KPI monitoring.</sub>
 
-</td>
-</tr>
-</table>
-
 ---
 
-<!-- ═══════════════════════ HONOURS ═══════════════════════ -->
 ## 🏆 Honours & Awards
 
-<table align="center" width="100%">
+<table>
 <tr>
-<td align="center" width="25%" bgcolor="#0D2137">
+<td align="center" width="25%" valign="top">
 
 ### 🥇
-**Winner**
+**Winner**  
 Open Doors: Russian Scholarship Project
 
 </td>
-<td align="center" width="25%" bgcolor="#0D2137">
+<td align="center" width="25%" valign="top">
 
 ### 🌟
-**Selected**
+**Selected**  
 From **12,000+ applicants** — PepsiCo Roshan Kal
 
 </td>
-<td align="center" width="25%" bgcolor="#0D2137">
+<td align="center" width="25%" valign="top">
 
 ### 🏅
-**Best Performance Award 2024**
+**Best Performance Award 2024**  
 ASME UET Taxila
 
 </td>
-<td align="center" width="25%" bgcolor="#0D2137">
+<td align="center" width="25%" valign="top">
 
 ### 🛠️
-**Registered Engineer**
+**Registered Engineer**  
 PEC, Nov 2025
 
 </td>
@@ -354,7 +314,6 @@ PEC, Nov 2025
 
 ---
 
-<!-- ═══════════════════════ CERTIFICATIONS ═══════════════════════ -->
 ## 📜 Certifications
 
 <div align="center">
@@ -372,7 +331,6 @@ PEC, Nov 2025
 
 ---
 
-<!-- ═══════════════════════ LEADERSHIP ═══════════════════════ -->
 ## 🤝 Leadership & Volunteering
 
 | Role | Organization | Period |
@@ -386,7 +344,6 @@ PEC, Nov 2025
 
 ---
 
-<!-- ═══════════════════════ LANGUAGES ═══════════════════════ -->
 ## 🗣️ Languages
 
 | Language | Level |
@@ -396,30 +353,29 @@ PEC, Nov 2025
 
 ---
 
-<!-- ═══════════════════════ LIVE DASHBOARD ═══════════════════════ -->
 ## 📊 Live Dashboard
 
 <div align="center">
 
-<!-- Top Languages Card -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadaliraza-cpu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0A1628&title_color=00B4D8&text_color=C9D6DF&langs_count=8&border_radius=12" height="170" alt="Top Languages"/>
+<img src="https://github-readme-stats.vercel.app/api?username=muhammadaliraza-cpu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A1628&title_color=00B4D8&icon_color=00B4D8&text_color=C9D6DF&rank_icon=github&include_all_commits=true&count_private=true&border_radius=12" height="180" alt="GitHub Stats"/>
 
-<!-- Streak Card — Working Mirror -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadaliraza-cpu&theme=tokyonight&hide_border=true&background=0A1628&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8&sideLabels=C9D6DF&dates=C9D6DF&border_radius=12" height="170" alt="GitHub Streak"/>
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=muhammadaliraza-cpu&theme=tokyonight&hide_border=true&background=0A1628&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8&sideLabels=C9D6DF&dates=C9D6DF&border_radius=12" height="180" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<!-- Profile Summary Cards (Alternative Dashboard) -->
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadaliraza-cpu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0A1628&title_color=00B4D8&text_color=C9D6DF&langs_count=8&border_radius=12" height="170" alt="Top Languages"/>
+
+<br/><br/>
+
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muhammadaliraza-cpu&theme=tokyonight" width="100%" alt="Profile Details"/>
 
 </div>
 
 ---
 
-<!-- ═══════════════════════ CONNECT ═══════════════════════ -->
-<div align="center">
-
 ## 🌐 Connect With Me
+
+<div align="center">
 
 <a href="https://www.linkedin.com/in/muhammad-ali-raza-b24351309/">
   <img src="https://img.shields.io/badge/LinkedIn-00B4D8?style=for-the-badge&logo=linkedin&logoColor=0A1628" alt="LinkedIn"/>
@@ -440,5 +396,4 @@ PEC, Nov 2025
 
 </div>
 
-<!-- ═══════════════════════ 3D FOOTER ═══════════════════════ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:0D2137,100:0A1628&height=130&section=footer&text=Let's%20Build%20Something%20Smart&fontSize=22&fontColor=FFFFFF&animation=twinkling" width="100%" alt="Footer"/>
