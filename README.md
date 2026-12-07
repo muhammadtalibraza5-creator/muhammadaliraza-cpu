@@ -357,17 +357,13 @@ PEC, Nov 2025
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=muhammadaliraza-cpu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A1628&title_color=00B4D8&icon_color=00B4D8&text_color=C9D6DF&rank_icon=github&include_all_commits=true&count_private=true&border_radius=12" height="180" alt="GitHub Stats"/>
-
-<img src="https://github-readme-streak-stats-eight.vercel.app/?user=muhammadaliraza-cpu&theme=tokyonight&hide_border=true&background=0A1628&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8&sideLabels=C9D6DF&dates=C9D6DF&border_radius=12" height="180" alt="GitHub Streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadaliraza-cpu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0A1628&title_color=00B4D8&text_color=C9D6DF&langs_count=8&border_radius=12" height="170" alt="Top Languages"/>
+<!-- Yeh cards GitHub Actions se generate honge (Step 2 dekhein) -->
+<img src="./profile/stats.svg" height="180" alt="GitHub Stats"/>
+<img src="./profile/streak.svg" height="180" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muhammadaliraza-cpu&theme=tokyonight" width="100%" alt="Profile Details"/>
+<img src="./profile/top-langs.svg" height="170" alt="Top Languages"/>
 
 </div>
 
